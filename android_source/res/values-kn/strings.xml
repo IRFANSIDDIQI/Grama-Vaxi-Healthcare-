@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Vaxi (ಗ್ರಾಮ-ವ್ಯಾಕ್ಸಿ)</string>
+    <string name="add_animal">Register Animal (ಪ್ರಾಣಿ ನೋಂದಾಯಿಸಿ)</string>
+    <string name="report_sick">Disease Alert (ರೋಗದ ಬಗ್ಗೆ ತಿಳಿಸಿ)</string>
+    <string name="next_shot">Next Shot (ಮುಂದಿನ ಲಸಿಕೆ)</string>
+    <string name="sheep">Sheep (ಕುರಿ)</string>
+    <string name="goat">Goat (ಮೇಕೆ)</string>
+    <string name="cattle">Cattle (ದನ)</string>
+    <string name="population">Village Population (ಗ್ರಾಮದ ಪ್ರಾಣಿಗಳ ಸಂಖ್ಯೆ)</string>
+</resources>

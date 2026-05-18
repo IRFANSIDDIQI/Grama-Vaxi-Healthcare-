@@ -1,0 +1,13 @@
+# Mark EVERYTHING as vendored except Kotlin to force stats
+* linguist-vendored
+src/** linguist-vendored
+*.html linguist-vendored
+*.css linguist-vendored
+*.json linguist-vendored
+*.ts linguist-vendored
+*.tsx linguist-vendored
+
+# Force Kotlin to be the only detectable language
+android_source/**/*.kt linguist-detectable=true
+android_source/**/*.kt linguist-language=Kotlin
+android_source/**/*.xml linguist-detectable=false
